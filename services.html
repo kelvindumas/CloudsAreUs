@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Clouds-Are-Us — Services (One‑Page)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* —— PRINT (A4) —— */
+    @page { size: A4; margin: 22mm; }
+    @media print {
+      .screen-only { display:none !important; }
+      a[href]::after { content: ""; }
+      body { background:#fff !important; }
+      .paper { border:0; box-shadow:none; }
+    }
+
+    /* —— BASE —— */
+    *{ box-sizing:border-box }
+    html,body{ height:100% }
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:#0b1020; background:#fff; line-height:1.45;
+    }
+
+    /* top bar (screen only) */
+    .top.screen-only{
+      position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between;
+      gap:12px; padding:10px 16px; background:#0b1020; color:#fff;
+    }
+    .btn{ display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid #cfdff5; background:#fff; color:#0b1020; text-decoration:none; font-weight:700; border-radius:8px; }
+
+    /* paper */
+    .wrap{ display:grid; place-items:start; padding:16px; }
+    .paper{ width:min(800px,96vw); margin:0 auto; background:#fff; border:1px solid #e6e6e6; box-shadow:0 8px 24px rgba(0,0,0,.06); padding:22px 24px 26px; }
+
+    h1{ font-size:24px; margin:0 0 4px; }
+    h2{ font-size:16px; margin:14px 0 6px; }
+    .lead{ margin:0 0 12px; color:#102635; }
+    .hr{ height:1px; background:#e9edf3; margin:14px 0; }
+    ul{ margin:8px 0 0 18px; padding:0; }
+    li{ margin:6px 0; }
+
+    .footer{ 
+      display:flex; 
+      flex-direction:column;
+      align-items:center;
+      gap:12px; 
+      margin-top:12px; 
+      font-size:14px; 
+    }
+    
+    .contact-buttons{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:8px;
+      width:100%;
+    }
+    
+    .contact-btn{
+      display:inline-block;
+      padding:12px 24px;
+      background:#0b1020;
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      border-radius:8px;
+      border:none;
+      cursor:default;
+      font-size:14px;
+      width:100%;
+      max-width:400px;
+      text-align:center;
+    }
+    @media print {
+      .contact-btn{
+        background:#0b1020;
+        color:#fff;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top screen-only">
+    <div><strong>Clouds-Are-Us</strong> — Services</div>
+    <div>
+      <a class="btn" href="index.html">← Back</a>
+      <a class="btn" href="#" onclick="window.print()">⤓ Save as PDF</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <main class="paper" role="main">
+      <h1>Clouds‑Are‑Us — Services (One‑Page)</h1>
+      <p class="lead">We design, build and operate cloud systems that are fast to ship, safe to run, and easy to observe.</p>
+
+      <div class="hr"></div>
+
+      <h2>What we do</h2>
+      <ul>
+        <li><strong>Cloud Architecture</strong>: secure VPCs, landing zones and guardrails.</li>
+        <li><strong>Backend Services</strong>: APIs, microservices and serverless.</li>
+        <li><strong>Front‑end &amp; UX</strong>: accessible interfaces with component libraries.</li>
+        <li><strong>DevOps &amp; CI/CD</strong>: pipelines, artifacts, blue/green &amp; canary.</li>
+        <li><strong>Observability</strong>: logs, metrics, traces and SLO dashboards.</li>
+        <li><strong>Security</strong>: IAM, encryption, vulnerability management, backups/DR.</li>
+      </ul>
+
+      <h2>How we work</h2>
+      <ul>
+        <li><strong>Discovery</strong>: scope, risks and success metrics in days, not weeks.</li>
+        <li><strong>Proof‑of‑Concept</strong>: a working slice that proves value early.</li>
+        <li><strong>Production Rollout</strong>: hardening, SLOs, runbooks and handover.</li>
+      </ul>
+
+      <div class="hr"></div>
+      <section class="footer">
+        <div class="contact-buttons">
+          <button class="contact-btn" type="button">
+            contact@cloudsareus.com
+          </button>
+          <button class="contact-btn" type="button">
+            83 123345678
+          </button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
